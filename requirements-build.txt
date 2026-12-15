@@ -1,0 +1,3 @@
+# Build machines only; nothing is installed on recipient computers.
+pyinstaller==6.22.3
+certifi==2026.11.20

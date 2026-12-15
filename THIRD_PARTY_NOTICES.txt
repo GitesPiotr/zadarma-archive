@@ -1,0 +1,18 @@
+Zadarma Archive — informacje o komponentach zewnętrznych
+========================================================
+Aplikacja jest przeznaczona do zbudowania z oficjalnych dystrybucji:
+- Python (Python Software Foundation License, dodatkowe licencje w dystrybucji):
+  https://www.python.org/psf/license/
+- Tcl/Tk: https://www.tcl.tk/software/tcltk/license.html
+- PyInstaller (GPL z wyjątkiem dotyczącym dystrybucji zbudowanych aplikacji):
+  https://pyinstaller.org/en/stable/license.html
+- certifi (Mozilla CA bundle; MPL 2.0): https://pypi.org/project/certifi/
+- OpenSSL/SQLite oraz biblioteki dostarczone z Pythonem:
+  https://www.openssl.org/source/license.html
+  https://sqlite.org/copyright.html
+- Warsaw.tzif (IANA time zone database): https://www.iana.org/time-zones
+
+Proces budowania kopiuje dostępne pliki licencyjne z zainstalowanych
+komponentów do folderu Licencje. Przed rozpowszechnianiem poza własną
+organizacją sprawdź kompletność informacji o komponentach i licencjach,
+w tym licencje systemowych bibliotek redystrybucyjnych w gotowym pakiecie.

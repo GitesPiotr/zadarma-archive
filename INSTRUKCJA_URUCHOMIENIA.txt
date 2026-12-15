@@ -1,0 +1,35 @@
+ZADARMA ARCHIVE 2.2.0 — PORTABLE
+================================
+Po otrzymaniu GOTOWEJ paczki binarnej (nie paczki Build_Source):
+
+1. Pobierz ZIP z zaufanego źródła i rozpakuj CAŁOŚĆ na swój komputer.
+2. Wybierz folder:
+   Windows-x64:          otwórz Zadarma Archive/Zadarma Archive.exe
+   macOS-Intel:          otwórz Zadarma Archive.app
+   macOS-Apple-Silicon:  otwórz Zadarma Archive.app
+   Na Macu: menu Apple > Ten Mac — sprawdź procesor lub układ.
+3. Nie przenoś samodzielnie EXE bez jego folderu z bibliotekami.
+   Na Macu rozpakuj ZIP systemowym Narzędziem archiwizacji, aby zachować
+   uprawnienia i symlinki w .app. Nie rozpakowuj go na Windows dla Maca.
+4. Niczego nie instalujesz. Wpisz swoje Key i Secret Zadarmy w Ustawieniach.
+   Sprawdź połączenie, pobierz listę nagrań albo przejdź do Raportów.
+5. Pliki zapisuj w wybranym folderze. Nie udostępniaj raportów i nagrań
+   osobom bez uprawnień. Klucze API nie są zapisywane na dysku.
+
+WAŻNE — podpis i bezpieczeństwo:
+- Kompilacje pilotażowe nie są podpisane certyfikatem zaufanego wydawcy Windows
+  ani notaryzowane przez Apple. Gatekeeper lub SmartScreen mogą ostrzegać
+  lub zablokować uruchomienie. Nie wyłączaj zabezpieczeń systemowych.
+  Jeśli organizacja blokuje program, potrzebna jest zaakceptowana, podpisana
+  wersja. Zweryfikuj źródło i sumę SHA-256 przed uruchomieniem.
+- „Portable” oznacza brak instalatora/Pythona u odbiorcy, nie gwarancję działania
+  na każdym systemie. Docelowo Windows 10/11 x64 i wspierane wersje macOS
+  na odpowiedniej architekturze; zakres zgodności potwierdzają testy wydania.
+  Windows ARM i 32-bit nie są objęte tymi kompilacjami.
+- Gmail może blokować EXE także w ZIP. Udostępnij zaufany link do pliku
+  w OneDrive/Drive, zamiast próbować obchodzić zabezpieczenia poczty.
+- Ustawienia bez sekretów są zapisywane w katalogu użytkownika:
+  Windows: %LOCALAPPDATA%/ZadarmaArchive/settings.json
+  macOS: ~/Library/Application Support/ZadarmaArchive/settings.json
+- Uruchomienie nie wymaga VPS, n8n ani dostępu do GitHuba.
+  Internet jest potrzebny do pobrania danych z API Zadarmy.

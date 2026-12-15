@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv*/
+build/
+dist/
+release/
+platform-inputs/
+*.zip
+*.mp3
+*.xlsx
+*.csv
+*.sqlite*
+settings.json
+.env*
+*.pem
+*.p12
+*.pfx
